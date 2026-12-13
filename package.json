@@ -1,0 +1,21 @@
+{
+  "name": "erp-inventory-flow",
+  "version": "1.0.0",
+  "description": "SME ERP Inventory Optimization: EOQ, Reorder Point (ROP), ABC Pareto Classification & Procurement Workflow",
+  "type": "module",
+  "scripts": {
+    "start": "node src/erpEngine.mjs",
+    "test": "node --test tests/erpEngine.test.mjs"
+  },
+  "keywords": [
+    "erp",
+    "mis",
+    "supply-chain",
+    "eoq",
+    "abc-analysis",
+    "systems-analysis",
+    "uml"
+  ],
+  "author": "Şükran Çay (@caysukran)",
+  "license": "MIT"
+}
